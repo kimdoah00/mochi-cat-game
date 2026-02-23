@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#fce4ec">
+  <title>모찌 고양이</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>모찌</h1>
+      <div id="mood-text">기분이 좋아요!</div>
+    </header>
+
+    <div id="scene">
+      <div id="room-bg"></div>
+      <div id="zzz" class="hidden">💤💤💤</div>
+      <div id="bubbles" class="hidden"></div>
+      <div id="sparkle" class="hidden">✨</div>
+      <div id="cat-container">
+        <div id="cat">
+          <div class="cat-ear cat-ear-left"></div>
+          <div class="cat-ear cat-ear-right"></div>
+          <div class="cat-head">
+            <div class="cat-eye cat-eye-left"><div class="cat-pupil"></div></div>
+            <div class="cat-eye cat-eye-right"><div class="cat-pupil"></div></div>
+            <div class="cat-nose"></div>
+            <div class="cat-mouth"></div>
+            <div class="cat-whisker cat-whisker-left-top"></div>
+            <div class="cat-whisker cat-whisker-left-bottom"></div>
+            <div class="cat-whisker cat-whisker-right-top"></div>
+            <div class="cat-whisker cat-whisker-right-bottom"></div>
+            <div class="cat-blush cat-blush-left"></div>
+            <div class="cat-blush cat-blush-right"></div>
+          </div>
+          <div class="cat-body"></div>
+          <div class="cat-tail"></div>
+          <div class="cat-paw cat-paw-left"></div>
+          <div class="cat-paw cat-paw-right"></div>
+        </div>
+      </div>
+      <div id="food-bowl" class="hidden">🍚</div>
+      <div id="toy" class="hidden">🧶</div>
+    </div>
+
+    <div id="stats">
+      <div class="stat">
+        <span class="stat-icon">🍚</span>
+        <div class="stat-bar"><div class="stat-fill" id="hunger-bar"></div></div>
+        <span class="stat-label">배부름</span>
+      </div>
+      <div class="stat">
+        <span class="stat-icon">😊</span>
+        <div class="stat-bar"><div class="stat-fill" id="happy-bar"></div></div>
+        <span class="stat-label">행복</span>
+      </div>
+      <div class="stat">
+        <span class="stat-icon">⚡</span>
+        <div class="stat-bar"><div class="stat-fill" id="energy-bar"></div></div>
+        <span class="stat-label">에너지</span>
+      </div>
+      <div class="stat">
+        <span class="stat-icon">🫧</span>
+        <div class="stat-bar"><div class="stat-fill" id="clean-bar"></div></div>
+        <span class="stat-label">깨끗함</span>
+      </div>
+    </div>
+
+    <div id="actions">
+      <button class="action-btn" id="btn-feed" onclick="doAction('feed')">
+        <span class="btn-icon">🍚</span>
+        <span class="btn-text">밥 주기</span>
+      </button>
+      <button class="action-btn" id="btn-play" onclick="doAction('play')">
+        <span class="btn-icon">🧶</span>
+        <span class="btn-text">놀아주기</span>
+      </button>
+      <button class="action-btn" id="btn-wash" onclick="doAction('wash')">
+        <span class="btn-icon">🛁</span>
+        <span class="btn-text">씻기기</span>
+      </button>
+      <button class="action-btn" id="btn-sleep" onclick="doAction('sleep')">
+        <span class="btn-icon">😴</span>
+        <span class="btn-text">재우기</span>
+      </button>
+    </div>
+
+    <div id="message-box" class="hidden"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

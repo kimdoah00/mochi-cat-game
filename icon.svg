@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#fce4ec"/>
+  <!-- Ears -->
+  <polygon points="130,180 180,80 230,180" fill="white" stroke="#f8bbd0" stroke-width="3"/>
+  <polygon points="282,180 332,80 382,180" fill="white" stroke="#f8bbd0" stroke-width="3"/>
+  <polygon points="150,170 180,110 210,170" fill="#ffcdd2"/>
+  <polygon points="302,170 332,110 362,170" fill="#ffcdd2"/>
+  <!-- Head -->
+  <ellipse cx="256" cy="260" rx="130" ry="115" fill="white"/>
+  <!-- Eyes -->
+  <ellipse cx="210" cy="250" rx="18" ry="20" fill="#333"/>
+  <ellipse cx="302" cy="250" rx="18" ry="20" fill="#333"/>
+  <circle cx="204" cy="244" r="6" fill="white"/>
+  <circle cx="296" cy="244" r="6" fill="white"/>
+  <!-- Nose -->
+  <ellipse cx="256" cy="285" rx="10" ry="7" fill="#ffab91"/>
+  <!-- Mouth -->
+  <path d="M244 295 Q256 310 268 295" fill="none" stroke="#d7ccc8" stroke-width="3" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="190" cy="290" rx="18" ry="10" fill="#ff8a8033"/>
+  <ellipse cx="322" cy="290" rx="18" ry="10" fill="#ff8a8033"/>
+  <!-- Body -->
+  <ellipse cx="256" cy="400" rx="100" ry="70" fill="white"/>
+  <!-- Paws -->
+  <ellipse cx="200" cy="440" rx="28" ry="18" fill="white" stroke="#f8bbd0" stroke-width="2"/>
+  <ellipse cx="312" cy="440" rx="28" ry="18" fill="white" stroke="#f8bbd0" stroke-width="2"/>
+  <circle cx="200" cy="438" r="6" fill="#ffcdd2"/>
+  <circle cx="312" cy="438" r="6" fill="#ffcdd2"/>
+</svg>

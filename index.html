@@ -13,85 +13,176 @@
 </head>
 <body>
   <div id="app">
-    <header>
-      <h1>모찌</h1>
-      <div id="mood-text">기분이 좋아요!</div>
-    </header>
 
-    <div id="scene">
-      <div id="room-bg"></div>
-      <div id="zzz" class="hidden">💤💤💤</div>
-      <div id="bubbles" class="hidden"></div>
-      <div id="sparkle" class="hidden">✨</div>
-      <div id="cat-container">
-        <div id="cat">
-          <div class="cat-ear cat-ear-left"></div>
-          <div class="cat-ear cat-ear-right"></div>
-          <div class="cat-head">
-            <div class="cat-eye cat-eye-left"><div class="cat-pupil"></div></div>
-            <div class="cat-eye cat-eye-right"><div class="cat-pupil"></div></div>
-            <div class="cat-nose"></div>
-            <div class="cat-mouth"></div>
-            <div class="cat-whisker cat-whisker-left-top"></div>
-            <div class="cat-whisker cat-whisker-left-bottom"></div>
-            <div class="cat-whisker cat-whisker-right-top"></div>
-            <div class="cat-whisker cat-whisker-right-bottom"></div>
-            <div class="cat-blush cat-blush-left"></div>
-            <div class="cat-blush cat-blush-right"></div>
+    <!-- === 홈 화면 === -->
+    <div class="screen active" id="screen-home">
+      <header>
+        <div id="coin-display">🪙 <span id="coin-count">50</span></div>
+        <h1>모찌</h1>
+        <div id="mood-text">기분이 좋아요!</div>
+      </header>
+
+      <div id="scene">
+        <div id="room-bg"></div>
+        <div id="room-deco"></div>
+        <div id="zzz" class="hidden">💤💤💤</div>
+        <div id="bubbles" class="hidden"></div>
+        <div id="sparkle" class="hidden">✨</div>
+        <div id="cat-container">
+          <div id="cat">
+            <div class="cat-accessory" id="acc-hat"></div>
+            <div class="cat-accessory" id="acc-glasses"></div>
+            <div class="cat-ear cat-ear-left"></div>
+            <div class="cat-ear cat-ear-right"></div>
+            <div class="cat-head">
+              <div class="cat-eye cat-eye-left"><div class="cat-pupil"></div></div>
+              <div class="cat-eye cat-eye-right"><div class="cat-pupil"></div></div>
+              <div class="cat-nose"></div>
+              <div class="cat-mouth"></div>
+              <div class="cat-whisker cat-whisker-left-top"></div>
+              <div class="cat-whisker cat-whisker-left-bottom"></div>
+              <div class="cat-whisker cat-whisker-right-top"></div>
+              <div class="cat-whisker cat-whisker-right-bottom"></div>
+              <div class="cat-blush cat-blush-left"></div>
+              <div class="cat-blush cat-blush-right"></div>
+            </div>
+            <div class="cat-body"></div>
+            <div class="cat-accessory" id="acc-scarf"></div>
+            <div class="cat-accessory" id="acc-cape"></div>
+            <div class="cat-tail"></div>
+            <div class="cat-paw cat-paw-left"></div>
+            <div class="cat-paw cat-paw-right"></div>
           </div>
-          <div class="cat-body"></div>
-          <div class="cat-tail"></div>
-          <div class="cat-paw cat-paw-left"></div>
-          <div class="cat-paw cat-paw-right"></div>
+        </div>
+        <div id="food-bowl" class="hidden">🍚</div>
+        <div id="toy" class="hidden">🧶</div>
+      </div>
+
+      <div id="stats">
+        <div class="stat">
+          <span class="stat-icon">🍚</span>
+          <div class="stat-bar"><div class="stat-fill" id="hunger-bar"></div></div>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">😊</span>
+          <div class="stat-bar"><div class="stat-fill" id="happy-bar"></div></div>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">⚡</span>
+          <div class="stat-bar"><div class="stat-fill" id="energy-bar"></div></div>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">🫧</span>
+          <div class="stat-bar"><div class="stat-fill" id="clean-bar"></div></div>
         </div>
       </div>
-      <div id="food-bowl" class="hidden">🍚</div>
-      <div id="toy" class="hidden">🧶</div>
-    </div>
 
-    <div id="stats">
-      <div class="stat">
-        <span class="stat-icon">🍚</span>
-        <div class="stat-bar"><div class="stat-fill" id="hunger-bar"></div></div>
-        <span class="stat-label">배부름</span>
-      </div>
-      <div class="stat">
-        <span class="stat-icon">😊</span>
-        <div class="stat-bar"><div class="stat-fill" id="happy-bar"></div></div>
-        <span class="stat-label">행복</span>
-      </div>
-      <div class="stat">
-        <span class="stat-icon">⚡</span>
-        <div class="stat-bar"><div class="stat-fill" id="energy-bar"></div></div>
-        <span class="stat-label">에너지</span>
-      </div>
-      <div class="stat">
-        <span class="stat-icon">🫧</span>
-        <div class="stat-bar"><div class="stat-fill" id="clean-bar"></div></div>
-        <span class="stat-label">깨끗함</span>
+      <div id="actions">
+        <button class="action-btn" onclick="doAction('feed')">
+          <span class="btn-icon">🍚</span><span class="btn-text">밥 주기</span>
+        </button>
+        <button class="action-btn" onclick="doAction('play')">
+          <span class="btn-icon">🧶</span><span class="btn-text">놀아주기</span>
+        </button>
+        <button class="action-btn" onclick="doAction('wash')">
+          <span class="btn-icon">🛁</span><span class="btn-text">씻기기</span>
+        </button>
+        <button class="action-btn" onclick="doAction('sleep')">
+          <span class="btn-icon">😴</span><span class="btn-text">재우기</span>
+        </button>
       </div>
     </div>
 
-    <div id="actions">
-      <button class="action-btn" id="btn-feed" onclick="doAction('feed')">
-        <span class="btn-icon">🍚</span>
-        <span class="btn-text">밥 주기</span>
-      </button>
-      <button class="action-btn" id="btn-play" onclick="doAction('play')">
-        <span class="btn-icon">🧶</span>
-        <span class="btn-text">놀아주기</span>
-      </button>
-      <button class="action-btn" id="btn-wash" onclick="doAction('wash')">
-        <span class="btn-icon">🛁</span>
-        <span class="btn-text">씻기기</span>
-      </button>
-      <button class="action-btn" id="btn-sleep" onclick="doAction('sleep')">
-        <span class="btn-icon">😴</span>
-        <span class="btn-text">재우기</span>
-      </button>
+    <!-- === 옷장 화면 === -->
+    <div class="screen" id="screen-closet">
+      <div class="screen-header">
+        <h2>옷장</h2>
+        <div class="coin-small">🪙 <span class="coin-sync"></span></div>
+      </div>
+      <div class="screen-subtitle">모찌를 예쁘게 꾸며주자!</div>
+
+      <div class="closet-preview">
+        <div id="closet-cat-mini">
+          <div class="mini-cat">
+            <div class="mini-accessory" id="preview-hat"></div>
+            <div class="mini-accessory" id="preview-glasses"></div>
+            <div class="mini-ear-l"></div>
+            <div class="mini-ear-r"></div>
+            <div class="mini-head">
+              <div class="mini-eye-l"></div>
+              <div class="mini-eye-r"></div>
+              <div class="mini-nose"></div>
+            </div>
+            <div class="mini-body"></div>
+            <div class="mini-accessory" id="preview-scarf"></div>
+            <div class="mini-accessory" id="preview-cape"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-grid" id="closet-grid"></div>
     </div>
 
+    <!-- === 방 꾸미기 화면 === -->
+    <div class="screen" id="screen-room">
+      <div class="screen-header">
+        <h2>방 꾸미기</h2>
+        <div class="coin-small">🪙 <span class="coin-sync"></span></div>
+      </div>
+      <div class="screen-subtitle">모찌 방을 예쁘게 바꿔보자!</div>
+      <div class="item-grid" id="room-grid"></div>
+    </div>
+
+    <!-- === 산책 화면 === -->
+    <div class="screen" id="screen-walk">
+      <div class="screen-header">
+        <h2>산책</h2>
+        <div class="coin-small">🪙 <span class="coin-sync"></span></div>
+      </div>
+
+      <div id="walk-scene">
+        <div id="walk-bg"></div>
+        <div id="walk-ground"></div>
+        <div id="walk-cat">🐱</div>
+        <div id="walk-event-icon"></div>
+      </div>
+      <div id="walk-message"></div>
+      <div id="walk-log"></div>
+      <button class="big-btn" id="btn-walk" onclick="goWalk()">산책 가자! 🐾</button>
+      <div id="walk-info">에너지 10 필요 / 코인과 아이템을 찾을 수 있어요</div>
+    </div>
+
+    <!-- === 친구 화면 === -->
+    <div class="screen" id="screen-friends">
+      <div class="screen-header">
+        <h2>친구들</h2>
+        <div class="coin-small">🪙 <span class="coin-sync"></span></div>
+      </div>
+      <div class="screen-subtitle" id="friend-subtitle">산책하면서 친구를 만나보자!</div>
+      <div id="friend-list"></div>
+    </div>
+
+    <!-- 메시지 팝업 -->
     <div id="message-box" class="hidden"></div>
+
+    <!-- === 하단 네비게이션 === -->
+    <nav id="bottom-nav">
+      <button class="nav-btn active" onclick="switchScreen('home')">
+        <span class="nav-icon">🏠</span><span class="nav-label">홈</span>
+      </button>
+      <button class="nav-btn" onclick="switchScreen('closet')">
+        <span class="nav-icon">👗</span><span class="nav-label">옷장</span>
+      </button>
+      <button class="nav-btn" onclick="switchScreen('room')">
+        <span class="nav-icon">🛋️</span><span class="nav-label">방</span>
+      </button>
+      <button class="nav-btn" onclick="switchScreen('walk')">
+        <span class="nav-icon">🌳</span><span class="nav-label">산책</span>
+      </button>
+      <button class="nav-btn" onclick="switchScreen('friends')">
+        <span class="nav-icon">😺</span><span class="nav-label">친구</span>
+      </button>
+    </nav>
   </div>
 
   <script src="app.js"></script>
